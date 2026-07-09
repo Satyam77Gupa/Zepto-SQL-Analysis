@@ -119,8 +119,8 @@ CREATE TABLE zepto (
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Satyam77Gupa/Zepto-SQL-Analysis-project.git
-   cd zepto-SQL-data-analysis-project
+   git clone https://github.com/Satyam77Gupa/Zepto-SQL-Analysis.git
+   cd Zepto-SQL-Analysis
    ```
 2. **Open zepto_SQL_data_analysis.sql**
 
